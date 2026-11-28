@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>¶1 · We need help</title>
+</head>
+<body>
+<div id="app"></div>
+<script>
+/* Data for the shared engine (engine.js). Based only on the paragraph and the scriptures it cites. */
+window.GAME={
+ "title": "¶1 · We need help",
+ "sub": "Sin made a big gap between people and God.",
+ "img": "../art/g-01.jpg",
+ "done": "Jehovah gives us the help we need!",
+ "doneEmoji": "🤝",
+ "rounds": [
+  {
+   "type": "quiz",
+   "q": "Why do all people need help?",
+   "opts": [
+    {
+     "t": "Because of sin",
+     "e": "💔",
+     "ok": 1,
+     "why": "Yes. Sin makes a gap between people and God."
+    },
+    {
+     "t": "Because they forgot their shoes",
+     "e": "👟",
+     "why": null
+    }
+   ],
+   "ref": "Ephesians 2:12; Colossians 1:21"
+  },
+  {
+   "type": "tf",
+   "items": [
+    {
+     "t": "Sin is like a big gap between people and God.",
+     "ok": 1,
+     "why": "True! It is like a deep gap."
+    },
+    {
+     "t": "We can cross that gap all by ourselves.",
+     "ok": 0,
+     "why": "False. We need help. Jehovah gives that help."
+    }
+   ]
+  },
+  {
+   "type": "fill",
+   "before": "Without help, we would have no",
+   "ans": "hope",
+   "after": "for the future.",
+   "opts": [
+    "hope",
+    "toys",
+    "snacks",
+    "hats"
+   ],
+   "why": "Yes — but Jehovah gives us hope!"
+  }
+ ],
+ "id": "w-01"
+};
+</script>
+<script src="../../../../sunday/engine.js"></script>
+</body>
+</html>
