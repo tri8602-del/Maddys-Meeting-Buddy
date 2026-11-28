@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>¶3 · A bridge over the gap</title>
+</head>
+<body>
+<div id="app"></div>
+<script>
+/* Data for the shared engine (engine.js). Based only on the paragraph and the scriptures it cites. */
+window.GAME={
+ "title": "¶3 · A bridge over the gap",
+ "sub": "Look at the picture. Find these things.",
+ "img": "../art/g-03.jpg",
+ "done": "The priesthood is like a bridge to Jehovah!",
+ "doneEmoji": "🌉",
+ "rounds": [
+  {
+   "type": "find",
+   "img": "../wt-pages/p21.jpg",
+   "q": "Look at the picture. Find these:",
+   "spots": [
+    {
+     "t": "The man walking",
+     "x": 13,
+     "y": 44,
+     "w": 9,
+     "h": 30,
+     "why": "Found him! He is crossing over."
+    },
+    {
+     "t": "The bridge",
+     "x": 25,
+     "y": 58,
+     "w": 60,
+     "h": 38,
+     "why": "Found it! The priesthood is like a bridge."
+    },
+    {
+     "t": "The deep gap",
+     "x": 43,
+     "y": 15,
+     "w": 10,
+     "h": 42,
+     "why": "Found it! Sin made a gap like this."
+    },
+    {
+     "t": "The dry, stormy side",
+     "x": 0,
+     "y": 0,
+     "w": 40,
+     "h": 44,
+     "why": "Found it! Life without Jehovah is dry and sad."
+    },
+    {
+     "t": "The green, happy side",
+     "x": 56,
+     "y": 28,
+     "w": 44,
+     "h": 29,
+     "why": "Found it! Jehovah wants us close to him."
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "q": "Why did Jehovah give Israel priests?",
+   "opts": [
+    {
+     "t": "To help people come close to him",
+     "e": "🌉",
+     "ok": 1,
+     "why": "Yes. Priests helped bridge the gap between God and people."
+    },
+    {
+     "t": "To make people stay far away",
+     "e": "🚧",
+     "why": null
+    }
+   ],
+   "ref": "Hebrews 5:1"
+  },
+  {
+   "type": "fill",
+   "before": "“Every high priest taken from among men is",
+   "ans": "appointed",
+   "after": "in their behalf.”",
+   "opts": [
+    "appointed",
+    "asleep",
+    "hiding",
+    "lost"
+   ],
+   "why": "Yes — that is our theme scripture!",
+   "ref": "Hebrews 5:1"
+  }
+ ],
+ "id": "w-03"
+};
+</script>
+<script src="../../../../sunday/engine.js"></script>
+</body>
+</html>

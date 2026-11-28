@@ -37,6 +37,8 @@ weeks/<Monday>/sunday/<issue>.pdf  the Watchtower issue PDF (Page button)
 3. **Sunday:** copy last week’s `sunday/` folder into `weeks/2026-10-12/sunday/` and edit it:
    - In `data.js`, update `meta`. That means `id`, which is the Sunday date and the key Sunday progress is saved under, plus `range`, `title`, `short`, `theme`, `wt`, the opening/closing songs and `about`. Also update `wtPage()` (paragraph → PDF page), `pTexts`, `easy`, `questions` and `units`. Each unit’s `game:'w-XX'` must match a file in `games/`.
    - Replace the files in `games/w-XX.html`, the `wt-pages/` pictures and the Watchtower PDF.
+   - Optional Secret chest code: set `meta.chestCode` (and `meta.chestItem`, the id of the secret shop item it opens). Brutus whispers it on the Sunday finish screen. The item itself goes in `THEME_SHOP`/`SHOP` in `index.html` with `secret:true, code:"…"`.
+   - If the article has a ¶19, put the review question under `questions.review` (otherwise `questions[19]` is used for the review).
 4. Edit `weeks/current.js`: point `midweek` at the new midweek folder and add the new Sunday study to `sundays` with the Sunday it is studied on (`meta.id`). Keep the previous entry until that Sunday has passed:
    ```js
    self.MMB_WEEK = {

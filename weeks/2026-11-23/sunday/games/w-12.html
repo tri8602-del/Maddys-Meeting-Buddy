@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>¶13 · Talk to Jehovah</title>
+</head>
+<body>
+<div id="app"></div>
+<script>
+/* Data for the shared engine (engine.js). Based only on the paragraph and the scriptures it cites. */
+window.GAME={
+ "title": "¶13 · Talk to Jehovah",
+ "sub": "We can pray to Jehovah freely!",
+ "img": "../art/g-12.jpg",
+ "done": "Jehovah always listens!",
+ "doneEmoji": "🙏",
+ "rounds": [
+  {
+   "type": "fill",
+   "before": "“Let us, then, approach the throne of undeserved kindness with freeness of",
+   "ans": "speech",
+   "after": "”",
+   "opts": [
+    "speech",
+    "shoes",
+    "sand",
+    "sleep"
+   ],
+   "why": "Yes! We can talk to Jehovah freely.",
+   "ref": "Hebrews 4:16"
+  },
+  {
+   "type": "tf",
+   "items": [
+    {
+     "t": "Jehovah is happy to hear us when we pray.",
+     "ok": 1,
+     "why": "True!"
+    },
+    {
+     "t": "If we don’t know what to say, Jehovah won’t listen.",
+     "ok": 0,
+     "why": "False. He still listens and understands."
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "q": "What can we tell Jehovah in prayer?",
+   "opts": [
+    {
+     "t": "Any worry we have",
+     "e": "💬",
+     "ok": 1,
+     "why": "Yes. We can share any concern with him."
+    },
+    {
+     "t": "Only happy things",
+     "e": "🤐",
+     "why": null
+    }
+   ],
+   "ref": "Romans 8:26"
+  }
+ ],
+ "id": "w-12"
+};
+</script>
+<script src="../../../../sunday/engine.js"></script>
+</body>
+</html>

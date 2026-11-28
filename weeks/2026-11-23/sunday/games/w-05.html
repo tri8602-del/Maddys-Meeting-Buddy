@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>¶5 · Sins forgiven</title>
+</head>
+<body>
+<div id="app"></div>
+<script>
+/* Data for the shared engine (engine.js). Based only on the paragraph and the scriptures it cites. */
+window.GAME={
+ "title": "¶5 · Sins forgiven",
+ "sub": "Priests offered sacrifices for the people.",
+ "img": "../art/g-05.jpg",
+ "done": "Jehovah loves to forgive!",
+ "doneEmoji": "😌",
+ "rounds": [
+  {
+   "type": "quiz",
+   "q": "What did priests offer for the people?",
+   "opts": [
+    {
+     "t": "Sacrifices, so sins could be forgiven",
+     "e": "🔥",
+     "ok": 1,
+     "why": "Yes. The sacrifices helped wipe sins away."
+    },
+    {
+     "t": "Birthday cakes",
+     "e": "🎂",
+     "why": null
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "q": "How did sorry Israelites feel when their sins were forgiven?",
+   "opts": [
+    {
+     "t": "So relieved and happy!",
+     "e": "😌",
+     "ok": 1,
+     "why": "Yes. What a relief!"
+    },
+    {
+     "t": "Angry",
+     "e": "😠",
+     "why": null
+    }
+   ],
+   "ref": "Psalm 51:9"
+  },
+  {
+   "type": "sort",
+   "bins": [
+    "Priests showed Jehovah’s…",
+    "Not true about Jehovah"
+   ],
+   "cards": [
+    {
+     "t": "Love",
+     "b": 0,
+     "why": "Yes — Jehovah loves his people."
+    },
+    {
+     "t": "Compassion",
+     "b": 0,
+     "why": "Yes — he cares how they feel."
+    },
+    {
+     "t": "Interest in saving them",
+     "b": 0,
+     "why": "Yes — he wants them to be saved."
+    },
+    {
+     "t": "Not caring",
+     "b": 1,
+     "why": "Right — Jehovah always cares."
+    },
+    {
+     "t": "Staying angry forever",
+     "b": 1,
+     "why": "Right — Jehovah forgives."
+    }
+   ],
+   "q": "Sort the cards."
+  }
+ ],
+ "id": "w-05"
+};
+</script>
+<script src="../../../../sunday/engine.js"></script>
+</body>
+</html>
