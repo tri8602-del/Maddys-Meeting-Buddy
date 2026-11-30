@@ -1,0 +1,437 @@
+{
+ "week": "2026-12-01",
+ "mode": "midweek",
+ "title": "Ezekiel 1–2",
+ "source": "Life and Ministry Meeting Workbook, November–December 2026, p. 8 (week of November 30–December 6, 2026); Walk Courageously With God, chapter 19, pp. 90–93",
+ "sourceUrl": "https://wol.jw.org/en/wol/d/r1/lp-e/202026405",
+ "noMatch": "Great question! Let’s ask Mom or Dad after the meeting!",
+ "suggested": [
+  "chariot",
+  "four-faces",
+  "tambourine",
+  "vow",
+  "not-afraid",
+  "kingdom"
+ ],
+ "qa": [
+  {
+   "id": "about",
+   "q": "What is this meeting about?",
+   "keys": [
+    "about",
+    "this week",
+    "tonight",
+    "theme",
+    "ezekiel 1"
+   ],
+   "a": "This meeting is about Ezekiel 1 and 2. Ezekiel saw Jehovah’s giant heavenly chariot. We also learn about brave Jephthah and his daughter.",
+   "src": "workbook, Nov 30–Dec 6"
+  },
+  {
+   "id": "chariot",
+   "q": "What did Ezekiel see?",
+   "keys": [
+    "chariot",
+    "chariots",
+    "chariet",
+    "vision",
+    "carriage",
+    "what did ezekiel see"
+   ],
+   "a": "Ezekiel saw a giant, glowing chariot with huge wheels. It is a picture of the heavenly part of Jehovah’s organization.",
+   "src": "Ezekiel 1:15-18 / workbook"
+  },
+  {
+   "id": "wheel",
+   "q": "What is a wheel inside a wheel?",
+   "keys": [
+    "wheel",
+    "wheels",
+    "weel",
+    "wheel within a wheel",
+    "any direction",
+    "turn"
+   ],
+   "a": "Each wheel looked like two wheels put together. So the chariot could go any direction without turning! It is super fast.",
+   "src": "Ezekiel 1:16-17 / rr ch. 3 ¶16-17"
+  },
+  {
+   "id": "eyes",
+   "q": "Why did the wheels have eyes?",
+   "keys": [
+    "eyes",
+    "eye",
+    "have eyes",
+    "rims",
+    "rim",
+    "see everything"
+   ],
+   "a": "The rims of the wheels were full of eyes. That shows Jehovah’s organization sees everything around it.",
+   "src": "Ezekiel 1:18 / rr ch. 3 ¶18"
+  },
+  {
+   "id": "control",
+   "q": "Who is in control of the chariot?",
+   "keys": [
+    "control",
+    "in control",
+    "drive",
+    "drives",
+    "driver",
+    "drives the chariot",
+    "steer",
+    "in charge"
+   ],
+   "a": "Jehovah is in control of the chariot! His holy spirit makes it move just where he wants.",
+   "src": "Ezekiel 1:20, 26-28 / workbook"
+  },
+  {
+   "id": "throne",
+   "q": "What did Jehovah’s throne look like?",
+   "keys": [
+    "throne",
+    "rainbow",
+    "sapphire",
+    "blue stone",
+    "glory",
+    "bright light"
+   ],
+   "a": "Ezekiel saw a throne like a big blue sapphire stone. There was a bright light all around Jehovah, like a rainbow in the clouds.",
+   "src": "Ezekiel 1:26-28"
+  },
+  {
+   "id": "keep-pace",
+   "q": "How can I keep up with Jehovah’s chariot?",
+   "keys": [
+    "keep pace",
+    "keep up",
+    "pace",
+    "jw broadcasting",
+    "broadcasting",
+    "convention",
+    "meetings"
+   ],
+   "a": "We keep up with Jehovah’s chariot by going to the meetings and conventions and by watching JW Broadcasting.",
+   "src": "workbook (pictures), Nov 30–Dec 6"
+  },
+  {
+   "id": "four-faces",
+   "q": "What were the four faces?",
+   "keys": [
+    "faces",
+    "face",
+    "four faces",
+    "cherub",
+    "cherubs",
+    "cherubim",
+    "living creatures",
+    "creatures"
+   ],
+   "a": "Each cherub had four faces: a man, a lion, a bull, and an eagle. They picture Jehovah’s wonderful qualities.",
+   "src": "Ezekiel 1:6, 10 / rr ch. 4 ¶5"
+  },
+  {
+   "id": "lion",
+   "q": "What does the lion face mean?",
+   "keys": [
+    "lion",
+    "lions",
+    "justice",
+    "fair"
+   ],
+   "a": "The lion face pictures courage and justice. Jehovah is always fair.",
+   "src": "Ezekiel 1:10 / rr ch. 4 ¶7"
+  },
+  {
+   "id": "eagle",
+   "q": "What does the eagle face mean?",
+   "keys": [
+    "eagle",
+    "eagles",
+    "wisdom",
+    "wise",
+    "bird",
+    "far away"
+   ],
+   "a": "The eagle face pictures wisdom. An eagle can see far into the distance, and Jehovah is very wise.",
+   "src": "Ezekiel 1:10 / rr ch. 4 ¶7"
+  },
+  {
+   "id": "bull",
+   "q": "What does the bull face mean?",
+   "keys": [
+    "bull",
+    "bulls",
+    "ox",
+    "cow",
+    "power",
+    "strong",
+    "strength"
+   ],
+   "a": "The bull face pictures power. Jehovah is great in power!",
+   "src": "Ezekiel 1:10 / rr ch. 4 ¶7"
+  },
+  {
+   "id": "man-face",
+   "q": "What does the man’s face mean?",
+   "keys": [
+    "man face",
+    "face of a man",
+    "human face",
+    "pictures love"
+   ],
+   "a": "The face of a man pictures love. Jehovah loves us, and we can show love too.",
+   "src": "Ezekiel 1:10 / rr ch. 4 ¶8"
+  },
+  {
+   "id": "reading",
+   "q": "What happened in the Bible reading?",
+   "keys": [
+    "bible reading",
+    "reading",
+    "ezekiel 2",
+    "stand up",
+    "son of man"
+   ],
+   "a": "Jehovah told Ezekiel: “Son of man, stand up on your feet.” Then He sent Ezekiel to talk to the people of Israel.",
+   "src": "Ezekiel 2:1-3"
+  },
+  {
+   "id": "not-afraid",
+   "q": "Why did Jehovah say do not be afraid?",
+   "keys": [
+    "afraid",
+    "scared",
+    "fear",
+    "scary",
+    "scorpions",
+    "thorns"
+   ],
+   "a": "Many people would not listen to Ezekiel. But Jehovah told him: “Do not be afraid of them.” Jehovah helped him be brave.",
+   "src": "Ezekiel 2:6-7"
+  },
+  {
+   "id": "scroll",
+   "q": "What was on the scroll?",
+   "keys": [
+    "scroll",
+    "scrol",
+    "writing",
+    "both sides",
+    "eat"
+   ],
+   "a": "A hand held out a scroll to Ezekiel. It had writing on the front and the back. It had sad words for the people.",
+   "src": "Ezekiel 2:9-10"
+  },
+  {
+   "id": "bible-study",
+   "q": "What do they offer at the door?",
+   "keys": [
+    "bible study",
+    "offer",
+    "door",
+    "house to house",
+    "kindness",
+    "kind"
+   ],
+   "a": "House to house, they kindly offer a Bible study. Being kind means thinking about how the other person feels.",
+   "src": "workbook / lmd lesson 3"
+  },
+  {
+   "id": "opposition",
+   "q": "What if a Bible student’s family doesn’t like it?",
+   "keys": [
+    "opposition",
+    "oppose",
+    "family",
+    "student",
+    "doesnt like",
+    "illustration"
+   ],
+   "a": "Sometimes a Bible student’s family does not like them studying. We can encourage them and teach in a simple way, with easy illustrations.",
+   "src": "workbook / lmd lesson 11"
+  },
+  {
+   "id": "kingdom",
+   "q": "What will God’s Kingdom do?",
+   "keys": [
+    "kingdom",
+    "kingdum",
+    "government",
+    "governments",
+    "daniel",
+    "replace",
+    "forever"
+   ],
+   "a": "God’s Kingdom is a real government in heaven. It will replace human governments, and it will last forever!",
+   "src": "Daniel 2:44 / lmd appendix A point 22"
+  },
+  {
+   "id": "jephthah",
+   "q": "Who was Jephthah?",
+   "keys": [
+    "jephthah",
+    "jeptha",
+    "jephtha",
+    "jeftha",
+    "jefthah",
+    "jepthah",
+    "gilead",
+    "leader"
+   ],
+   "a": "Jephthah was a brave man who led God’s people against the Ammonites. The Bible lists him with people of great faith.",
+   "src": "wcg ch. 19 / Hebrews 11:32"
+  },
+  {
+   "id": "peace",
+   "q": "Did Jephthah try to make peace?",
+   "keys": [
+    "peace",
+    "messengers",
+    "king",
+    "make peace"
+   ],
+   "a": "Yes! First Jephthah sent messengers to the Ammonite king to try to make peace. But the king would not listen.",
+   "src": "Judges 11:12, 28 / wcg ch. 19"
+  },
+  {
+   "id": "vow",
+   "q": "What is a vow?",
+   "keys": [
+    "vow",
+    "vowe",
+    "promise",
+    "promised",
+    "promises"
+   ],
+   "a": "A vow is a special promise to Jehovah. Jephthah promised that the first one to come out of his house would become Jehovah’s and serve Him.",
+   "src": "Judges 11:30-31 / wcg ch. 19"
+  },
+  {
+   "id": "daughter",
+   "q": "Who came out of Jephthah’s house first?",
+   "keys": [
+    "daughter",
+    "came out",
+    "first",
+    "only child",
+    "girl"
+   ],
+   "a": "His daughter came out first! She was his one and only child.",
+   "src": "Judges 11:34"
+  },
+  {
+   "id": "tambourine",
+   "q": "What was his daughter playing?",
+   "keys": [
+    "tambourine",
+    "tamborine",
+    "tambourene",
+    "dancing",
+    "dance",
+    "music",
+    "playing"
+   ],
+   "a": "She came out dancing and playing a tambourine to welcome her dad home!",
+   "src": "Judges 11:34"
+  },
+  {
+   "id": "sad",
+   "q": "Why was Jephthah sad?",
+   "keys": [
+    "sad",
+    "jephthah sad",
+    "cry",
+    "crying",
+    "ripped",
+    "broken heart"
+   ],
+   "a": "Jephthah loved his daughter very much. Now she would serve at the tabernacle and never get married or have children. But he kept his promise to Jehovah.",
+   "src": "Judges 11:35 / wcg ch. 19"
+  },
+  {
+   "id": "brave-daughter",
+   "q": "Why was Jephthah’s daughter brave?",
+   "keys": [
+    "brave",
+    "daughter brave",
+    "courage",
+    "courageous",
+    "loyal",
+    "as you have promised"
+   ],
+   "a": "She told her dad: “If you have opened your mouth to Jehovah, do to me as you have promised.” She helped him keep his promise.",
+   "src": "Judges 11:36 / wcg ch. 19"
+  },
+  {
+   "id": "tabernacle",
+   "q": "What did his daughter do at the tabernacle?",
+   "keys": [
+    "tabernacle",
+    "serve",
+    "served",
+    "shiloh",
+    "tent"
+   ],
+   "a": "She served Jehovah at the tabernacle. Little Samuel may have lived there at the same time!",
+   "src": "wcg ch. 19"
+  },
+  {
+   "id": "praise-her",
+   "q": "What did the young women of Israel do?",
+   "keys": [
+    "young women",
+    "praise",
+    "commend",
+    "four days",
+    "every year"
+   ],
+   "a": "Every year, the young women of Israel went to praise Jephthah’s daughter for four days.",
+   "src": "Judges 11:40 / wcg ch. 19"
+  },
+  {
+   "id": "idols",
+   "q": "Why did the Israelites break their idols?",
+   "keys": [
+    "idol",
+    "idols",
+    "false gods",
+    "statue",
+    "pole",
+    "ammonites"
+   ],
+   "a": "The Israelites had stopped serving Jehovah. Then they threw away their false gods and served Jehovah again.",
+   "src": "Judges 10:16 / wcg ch. 19 picture A"
+  },
+  {
+   "id": "care-package",
+   "q": "What was in the box in the picture?",
+   "keys": [
+    "box",
+    "package",
+    "care package",
+    "gifts",
+    "card",
+    "present"
+   ],
+   "a": "Friends sent a sister a box with food, gifts, and a card. We can encourage our friends to stay brave, too.",
+   "src": "wcg ch. 19 picture B"
+  },
+  {
+   "id": "songs",
+   "q": "What songs do we sing tonight?",
+   "keys": [
+    "song",
+    "songs",
+    "sing",
+    "65",
+    "63",
+    "134",
+    "move ahead",
+    "trust from god"
+   ],
+   "a": "Song 65 “Move Ahead!”, song 63 “We’re Jehovah’s Witnesses!”, and song 134 “Children Are a Trust From God.”",
+   "src": "workbook / “Sing Out Joyfully”"
+  }
+ ]
+}
