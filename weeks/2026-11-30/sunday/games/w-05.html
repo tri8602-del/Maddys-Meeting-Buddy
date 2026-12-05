@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>¶6 · How people talk</title>
+</head>
+<body>
+<div id="app"></div>
+<script>
+/* Data for the shared engine (engine.js). Based only on the paragraph and the scriptures it cites. */
+window.GAME={
+ "title": "¶6 · How people talk",
+ "sub": "The Bible said people in the last days would brag.",
+ "img": "../art/g-05.jpg",
+ "done": "We choose kind words!",
+ "doneEmoji": "🗣️",
+ "rounds": [
+  {
+   "type": "quiz",
+   "q": "The Bible said people in the last days would be…",
+   "opts": [
+    {
+     "t": "Boastful — always bragging",
+     "e": "📢",
+     "ok": 1,
+     "why": "Yes. And people often show that in how they talk."
+    },
+    {
+     "t": "Quiet and humble",
+     "e": "🤫",
+     "why": null
+    }
+   ],
+   "ref": "2 Timothy 3:1-3"
+  },
+  {
+   "type": "sort",
+   "bins": [
+    "The world’s way of talking",
+    "Kind, clean words"
+   ],
+   "cards": [
+    {
+     "t": "Bragging: “I’m the best!”",
+     "b": 0,
+     "why": "Right. That is boastful."
+    },
+    {
+     "t": "Yelling mean words",
+     "b": 0,
+     "why": "Right. That is how the world talks."
+    },
+    {
+     "t": "Bad words",
+     "b": 0,
+     "why": "Right. The Bible says to stay away from them."
+    },
+    {
+     "t": "“Thank you!”",
+     "b": 1,
+     "why": "Yes! Kind words."
+    },
+    {
+     "t": "“Can I help you?”",
+     "b": 1,
+     "why": "Yes! Kind words."
+    }
+   ],
+   "q": "Sort the words."
+  }
+ ],
+ "id": "w-05"
+};
+</script>
+<script src="../../../../sunday/engine.js"></script>
+</body>
+</html>

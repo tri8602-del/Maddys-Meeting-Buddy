@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>¶7 · Check my words</title>
+</head>
+<body>
+<div id="app"></div>
+<script>
+/* Data for the shared engine (engine.js). Based only on the paragraph and the scriptures it cites. */
+window.GAME={
+ "title": "¶7 · Check my words",
+ "sub": "Ask yourself questions about how you talk.",
+ "img": "../art/g-06.jpg",
+ "done": "Good words in person and online!",
+ "doneEmoji": "🪞",
+ "rounds": [
+  {
+   "type": "tf",
+   "items": [
+    {
+     "t": "We should use good words when we talk in person.",
+     "ok": 1,
+     "why": "True!"
+    },
+    {
+     "t": "When we type or text, our words don’t matter.",
+     "ok": 0,
+     "why": "False. We should be good examples whether we talk in person or “electronically.”"
+    },
+    {
+     "t": "A worshipper of God keeps “a tight rein on his tongue.”",
+     "ok": 1,
+     "why": "True! That is from James 1:26."
+    }
+   ]
+  },
+  {
+   "type": "fill",
+   "before": "Ask yourself: ‘Do I speak",
+   "ans": "harshly",
+   "after": "to my family?’",
+   "opts": [
+    "harshly",
+    "French",
+    "backwards",
+    "underwater"
+   ],
+   "why": "Yes. And, ‘What would my family say about my speech?’"
+  }
+ ],
+ "id": "w-06"
+};
+</script>
+<script src="../../../../sunday/engine.js"></script>
+</body>
+</html>
