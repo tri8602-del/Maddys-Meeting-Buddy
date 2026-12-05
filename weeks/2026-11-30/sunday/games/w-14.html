@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>¶15 · Gloria’s choice</title>
+</head>
+<body>
+<div id="app"></div>
+<script>
+/* Data for the shared engine (engine.js). Based only on the paragraph and the scriptures it cites. */
+window.GAME={
+ "title": "¶15 · Gloria’s choice",
+ "sub": "Look at the picture. Find these things.",
+ "img": "../art/g-14.jpg",
+ "done": "Gloria is rich with spiritual blessings!",
+ "doneEmoji": "💎",
+ "rounds": [
+  {
+   "type": "find",
+   "img": "../wt-pages/p30.jpg",
+   "q": "Look at the picture. Find these:",
+   "spots": [
+    {
+     "t": "The Bible video on the TV",
+     "x": 2,
+     "y": 17,
+     "w": 20,
+     "h": 40,
+     "why": "Found it! A good choice to watch."
+    },
+    {
+     "t": "The open Bible",
+     "x": 55,
+     "y": 52,
+     "w": 13,
+     "h": 17,
+     "why": "Found it! She is following along."
+    },
+    {
+     "t": "The tablet",
+     "x": 71,
+     "y": 53,
+     "w": 8,
+     "h": 14,
+     "why": "Found it! He is reading the Bible on it."
+    },
+    {
+     "t": "The smiling wife",
+     "x": 68,
+     "y": 26,
+     "w": 12,
+     "h": 24,
+     "why": "Found her! She is happy."
+    },
+    {
+     "t": "The smiling husband",
+     "x": 86,
+     "y": 28,
+     "w": 12,
+     "h": 26,
+     "why": "Found him! Good choices make us happy."
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "q": "What did Gloria want that pulled her away from the meetings?",
+   "opts": [
+    {
+     "t": "To be rich and famous",
+     "e": "💰",
+     "ok": 1,
+     "why": "Yes. Those goals came from the spirit of the world."
+    },
+    {
+     "t": "To help others",
+     "e": "🤝",
+     "why": null
+    }
+   ]
+  },
+  {
+   "type": "tf",
+   "items": [
+    {
+     "t": "Gloria spent more time in Bible study and prayer.",
+     "ok": 1,
+     "why": "True!"
+    },
+    {
+     "t": "She stopped spending time with people who did not serve Jehovah.",
+     "ok": 1,
+     "why": "True."
+    },
+    {
+     "t": "Now she is sad and empty.",
+     "ok": 0,
+     "why": "False! She says, “Now I’m rich with spiritual blessings.”"
+    }
+   ]
+  }
+ ],
+ "id": "w-14"
+};
+</script>
+<script src="../../../../sunday/engine.js"></script>
+</body>
+</html>
