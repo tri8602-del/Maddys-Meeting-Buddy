@@ -1,0 +1,9 @@
+name = "meeting-buddy-ai"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+AI_BASE_URL = "https://api.openai.com/v1"
+AI_MODEL = "gpt-4o-mini"
+ALLOWED_ORIGINS = "https://tri8602-del.github.io"
+# Secret (never commit): wrangler secret put AI_API_KEY

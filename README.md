@@ -14,6 +14,19 @@ The 🎵 Song button is on the start screen, in the Midweek meeting and on the S
 - Songs 1–151 come from `songs/`. These are page images of the whole *“Sing Out Joyfully”* lead-sheet book (`sjjsm_E.pdf`), plus `songs/songs.js`, which maps each song number to its title and pages. The map was built from the PDF’s own text, so it isn’t guessed. Run `tools/build_songs.py` only if jw.org ever replaces that PDF.
 - Newer songs (152 and up) don’t have a lead-sheet PDF on jw.org yet. Add their sheet image to the week pack’s `SONG_SHEETS` (as song 158 is in `weeks/2026-11-23/midweek/`, from the jw.org original-song lead sheet), and the Song button will show it.
 
+## 🐶 Ask Brutus
+
+Maddy can ask Brutus anything she would otherwise whisper to Mom. On Sunday, tap **🐶 Ask Brutus** on the top bar, or tap Brutus's face. In Midweek, tap **Ask Buddy**. There are six yellow question chips: 4 from this week's lesson and 2 everyday ones. Typed questions are matched by keywords, with one typo allowed on longer words. Answers come in this order:
+
+1. **This week's lesson bank** (`weeks/<Monday>/<midweek|sunday>/ask-brutus.json`). Each answer shows its 📖 source. With no bank, Midweek uses the week pack's `BUDDY_FACTS`.
+2. **Built-in app + meeting bank** (`ask-brutus-builtin.js`). It's always on and offline: how to use every feature, with button names as they show on screen, plus "how much longer" (from the real progress), bored, hungry, bathroom, tired and so on. For needs, Maddy quietly tells Mom.
+3. **Built-in general bank** (same file): animals, colors, weather, numbers, simple math, Brutus the German shepherd puppy. It's skipped for sensitive questions.
+4. **A small AI** for simple everyday questions only. It's online only, and its answers are labeled "🐾 Brutus thinks", with no source. Anything about the meeting, this week's lesson words, the Bible, God, religion, holidays, magic, death, scary or adult topics, or personal info is never sent. Those get "Great question! Let’s ask Mom or Dad after the meeting!". The answer is checked again on the iPad. There are limits of 3 a minute and 20 an hour per iPad, plus an 8-second timeout, and offline or on an error the app falls back quietly. The AI is off while `MMB_ASK_AI_URL` at the top of `ask-brutus.js` is empty. See `ai-worker/README.md` to deploy it.
+
+A built-in app/meeting answer wins over a lesson answer that fits less well, so "I need the bathroom" never gets a lesson line. A general answer wins only when it fits far better. The built-in banks are generated from `tools/ask-brutus/builtin.py` (run `python3 tools/ask-brutus/gen.py`).
+
+- Week bank schema: `{"week","mode","title","source","noMatch","suggested":[ids],"qa":[{"id","q","keys":[...],"a","src"}]}`
+
 ## Folder layout
 
 ```
@@ -25,6 +38,10 @@ media/                     Brutus, shop art, Midweek pictures and song sheets
 weeks/current.js           ← THE weekly switch: which week folders to use
 weeks/<Monday>/midweek/week.js     Midweek week pack (WEEK, meetingParts, checks, games, songs, buddy answers)
 weeks/<Monday>/sunday/data.js      Sunday week pack (meta, paragraph text, Maddy text, questions, units)
+weeks/<Monday>/*/ask-brutus.json   Ask Brutus question bank for that meeting (optional)
+ask-brutus.js              Ask Brutus matcher, guard and AI client (shared by both modes)
+ask-brutus-builtin.js      Ask Brutus built-in app/meeting/general banks (always on)
+ai-worker/                 Cloudflare worker for the restricted AI (not part of the site; deploy separately)
 weeks/<Monday>/sunday/games/w-XX.html   one game per unit (data only; loads ../../../../sunday/engine.js)
 weeks/<Monday>/sunday/wt-pages/    Watchtower pictures used by paragraphs and games
 weeks/<Monday>/sunday/<issue>.pdf  the Watchtower issue PDF (Page button)
