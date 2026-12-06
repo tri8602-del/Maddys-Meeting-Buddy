@@ -23,7 +23,7 @@ Maddy can ask Brutus anything she would otherwise whisper to Mom. On Sunday, tap
 3. **Built-in general bank** (same file): animals, colors, weather, numbers, simple math, Brutus the German shepherd puppy. It's skipped for sensitive questions.
 4. **A small AI** for simple everyday questions only. It's online only, and its answers are labeled "🐾 Brutus thinks", with no source. Anything about the meeting, this week's lesson words, the Bible, God, religion, holidays, magic, death, scary or adult topics, or personal info is never sent. Those get "Great question! Let’s ask Mom or Dad after the meeting!". The answer is checked again on the iPad. There are limits of 3 a minute and 20 an hour per iPad, plus an 8-second timeout, and offline or on an error the app falls back quietly. The AI is off while `MMB_ASK_AI_URL` at the top of `ask-brutus.js` is empty. See `ai-worker/README.md` to deploy it.
 
-A built-in app/meeting answer wins over a lesson answer that fits less well, so "I need the bathroom" never gets a lesson line. A general answer wins only when it fits far better. The built-in banks are generated from `/workspace/meeting-buddy/ab2/builtin.py` (`gen.py`), but `ask-brutus-builtin.js` can be edited directly.
+A built-in app/meeting answer wins over a lesson answer that fits less well, so "I need the bathroom" never gets a lesson line. A general answer wins only when it fits far better. The built-in banks are generated from `tools/ask-brutus/builtin.py` (run `python3 tools/ask-brutus/gen.py`).
 
 - Week bank schema: `{"week","mode","title","source","noMatch","suggested":[ids],"qa":[{"id","q","keys":[...],"a","src"}]}`
 

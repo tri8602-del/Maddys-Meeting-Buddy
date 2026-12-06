@@ -12,4 +12,4 @@ npx wrangler deploy           # -> https://meeting-buddy-ai.<account>.workers.de
 ```
 Then set `MMB_ASK_AI_URL` at the top of `../ask-brutus.js` to that URL. While it's empty, the AI is off and every bank still works.
 
-Local test: `node ../../meeting-buddy/ab2/worker_test.mjs` runs this file against a fake AI model.
+Tested locally against a fake AI model (worker_test.mjs and mock_ai_server.mjs on the build box, /workspace/meeting-buddy/ab2/).

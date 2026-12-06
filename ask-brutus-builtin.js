@@ -1,5 +1,5 @@
 /* ASK BRUTUS built-in banks: always on, offline, the same every week (not lesson material).
-   GENERATED from /workspace/meeting-buddy/ab2/builtin.py — edit there and re-run gen.py, or edit carefully here.
+   GENERATED from tools/ask-brutus/builtin.py — edit there and run: python3 tools/ask-brutus/gen.py, or edit carefully here.
    kind: app = how to use the app (button names as on screen), meeting = meeting behavior & needs,
    general = everyday kid curiosity. Answers starting with @ (or containing @word) are filled in live
    by ask-brutus.js: @progress (where we are / how much longer), @parttitle, @time, @today, @math. */
