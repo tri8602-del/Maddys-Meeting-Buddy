@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>¶12 · The Internet</title>
+</head>
+<body>
+<div id="app"></div>
+<script>
+/* Data for the shared engine (engine.js). Based only on the paragraph and the scriptures it cites. */
+window.GAME={
+ "title": "¶12 · The Internet",
+ "sub": "Much on the Internet shows the spirit of the world.",
+ "img": "../art/g-11.jpg",
+ "done": "We stay wise online!",
+ "doneEmoji": "🌐",
+ "rounds": [
+  {
+   "type": "quiz",
+   "q": "What does much of the Internet promote?",
+   "opts": [
+    {
+     "t": "The spirit of the world",
+     "e": "🌫️",
+     "ok": 1,
+     "why": "Yes. So we must be careful."
+    },
+    {
+     "t": "Only good things",
+     "e": "🌈",
+     "why": null
+    }
+   ]
+  },
+  {
+   "type": "tf",
+   "items": [
+    {
+     "t": "Some things online are not true and fool many people.",
+     "ok": 1,
+     "why": "True. The article says it “distorts reality and misleads many.”"
+    },
+    {
+     "t": "Pictures of fun trips online can make us want to play more than worship.",
+     "ok": 1,
+     "why": "True. Remember, our worship comes first."
+    },
+    {
+     "t": "Everything we see online is safe.",
+     "ok": 0,
+     "why": "False. Much online shows the world’s spirit."
+    }
+   ]
+  },
+  {
+   "type": "fill",
+   "before": "“Not forsaking our",
+   "ans": "meeting",
+   "after": "together.”",
+   "opts": [
+    "meeting",
+    "pizza",
+    "birthday",
+    "bedtime"
+   ],
+   "why": "Yes! We keep going to our meetings.",
+   "ref": "Hebrews 10:24, 25"
+  }
+ ],
+ "id": "w-11"
+};
+</script>
+<script src="../../../../sunday/engine.js"></script>
+</body>
+</html>

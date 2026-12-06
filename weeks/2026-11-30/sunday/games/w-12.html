@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>¶13 · Check my screen time</title>
+</head>
+<body>
+<div id="app"></div>
+<script>
+/* Data for the shared engine (engine.js). Based only on the paragraph and the scriptures it cites. */
+window.GAME={
+ "title": "¶13 · Check my screen time",
+ "sub": "Ask yourself questions about time online.",
+ "img": "../art/g-12.jpg",
+ "done": "Make the best use of your time!",
+ "doneEmoji": "⏱️",
+ "rounds": [
+  {
+   "type": "quiz",
+   "q": "What can I ask myself about time online?",
+   "opts": [
+    {
+     "t": "How much time do I spend scrolling for no reason?",
+     "e": "⏱️",
+     "ok": 1,
+     "why": "Yes. Make “the best use of your time.”"
+    },
+    {
+     "t": "Which video is the silliest?",
+     "e": "🤪",
+     "why": null
+    }
+   ],
+   "ref": "Ephesians 5:15, 16"
+  },
+  {
+   "type": "fill",
+   "before": "“Turn my eyes away from looking at what is",
+   "ans": "worthless",
+   "after": "”",
+   "opts": [
+    "worthless",
+    "yellow",
+    "funny",
+    "tiny"
+   ],
+   "why": "Yes. Turn away quickly from bad things.",
+   "ref": "Psalm 119:37"
+  },
+  {
+   "type": "tf",
+   "items": [
+    {
+     "t": "I should believe everything I read online.",
+     "ok": 0,
+     "why": "False. Check the facts!"
+    },
+    {
+     "t": "“The naive person believes every word, But the shrewd one ponders each step.”",
+     "ok": 1,
+     "why": "True! That is Proverbs 14:15."
+    }
+   ]
+  }
+ ],
+ "id": "w-12"
+};
+</script>
+<script src="../../../../sunday/engine.js"></script>
+</body>
+</html>

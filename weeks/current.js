@@ -7,9 +7,10 @@
    Changing this file also refreshes the offline copy (sw.js re-reads it).
    ============================================================ */
 self.MMB_WEEK = {
-  midweek: "weeks/2026-11-23/midweek",
+  midweek: "weeks/2026-11-30/midweek",
   sundays: [
-    {date: "2026-11-22", path: "weeks/2026-11-16/sunday"}
+    {date: "2026-11-22", path: "weeks/2026-11-16/sunday"},
+    {date: "2026-12-06", path: "weeks/2026-11-30/sunday"}
   ]
 };
 (function(w){
