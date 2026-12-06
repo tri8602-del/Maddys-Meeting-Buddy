@@ -199,6 +199,8 @@ button,input,textarea{font:inherit}button{border:0;cursor:pointer}button:disable
 
 .finish{background:#fff;border-radius:16px;padding:28px 16px;text-align:center;margin:auto;width:min(560px,100%)}
 .finishStats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:16px 0}
+.chestWhisper{background:#fff8df;border:2px dashed #e6c35a;border-radius:16px;padding:12px;margin:0 0 14px;font-weight:800;line-height:1.4}
+.chestWhisper .chestCode{display:inline-block;background:#6d5dfc;color:#fff;border-radius:999px;padding:4px 12px;letter-spacing:.08em;margin-left:4px}
 .stat{background:#f7f8fb;border-radius:12px;padding:12px;font-weight:850}
 
 @media(max-width:700px){.talkGrid{grid-template-columns:1fr}.watch{grid-template-rows:auto minmax(0,.9fr) minmax(0,1.2fr) auto}.nextCol{width:96px}}
@@ -487,7 +489,7 @@ function watch(){
   const u=unit(), key=u.id, earned=state.earned[key]||0, score=state.activityStars[key];
   if(!state.readAt[key]) {state.readAt[key]=Date.now(); save()}
   const qa=state.questionAnswers[key]||'';
-  const q=questions[u.review?19:u.ps[u.ps.length-1]];
+  const q=questions[u.review?('review' in questions?'review':19):u.ps[u.ps.length-1]];   // review key: 'review' if the pack has it (articles with a ¶19), else 19
   const title=unitLabel(u);
   const playOn=state.test||sawParagraph(key);
   const gameOn=playOn&&!!u.game;
@@ -1121,10 +1123,20 @@ function finish(){
     <div class="eyebrow">Done</div>
     <h1>Great job, Maddy</h1>
     <div class="finishStats"><div class="stat">⭐ ${state.stars}</div><div class="stat">${units.length*3} possible</div><div class="stat">${Object.values(state.questionAnswers).filter(Boolean).length} answers</div></div>
+    ${chestWhisperHTML()}
     <p><button class="secondary" id="end84">🎵 Song ${WK.songClose} — ${esc(WK.songCloseTitle)}</button></p>
     <button class="secondary" id="openShop2">⭐ Star shop</button>
     <button class="primary" id="restart">New meeting</button>
   </section>`;
+}
+/* Sunday Secret chest code: if the week pack sets meta.chestCode, Brutus whispers it on the finish
+   screen (like the Midweek ride-home recap). Nothing unlocks here; she types it into the Star shop's Secret chest. */
+function chestWhisperHTML(){
+  const code=String(WK.chestCode||'').trim();
+  if(!code) return '';
+  let owned=[]; try{owned=JSON.parse(localStorage.getItem('mmb2_shop_owned')||'[]')||[]}catch(e){}
+  const opened=!!(WK.chestItem&&owned.includes(WK.chestItem));
+  return `<div class="chestWhisper" id="chestWhisper">🤫 Brutus whispers a secret word for the Secret chest: <strong class="chestCode">${esc(code.toUpperCase())}</strong><span class="small" style="display:block;margin-top:6px">${opened?'You opened it! Nice.':'Type it in the Star shop’s Secret chest.'}</span></div>`;
 }
 function wearing(){if(HOST) try{return HOST.wearing()}catch(e){} return []}
 function isWearing(id){return wearing().includes(id)}

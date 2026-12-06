@@ -1,0 +1,391 @@
+{
+ "week": "2026-12-06",
+ "mode": "sunday",
+ "title": "Guard Against “the Spirit of the World”",
+ "source": "The Watchtower (Study), September 2026, pp. 26–31, study article for November 30–December 6, 2026",
+ "sourceUrl": "https://wol.jw.org/en/wol/d/r1/lp-e/2026566",
+ "noMatch": "Great question! Let’s ask Mom or Dad after the meeting!",
+ "suggested": [
+  "about",
+  "like-air",
+  "who-rules",
+  "bad-words",
+  "stronger",
+  "gloria"
+ ],
+ "qa": [
+  {
+   "id": "about",
+   "q": "What is this week about?",
+   "keys": [
+    "about",
+    "this week",
+    "article",
+    "lesson",
+    "today",
+    "theme"
+   ],
+   "a": "This week is about guarding against “the spirit of the world.” We guard our words, how we act, and how we use the Internet.",
+   "src": "Watchtower par. 3, 17"
+  },
+  {
+   "id": "theme-scripture",
+   "q": "What is the theme scripture?",
+   "keys": [
+    "theme scripture",
+    "theme verse",
+    "1 john 2:16",
+    "first john",
+    "originate",
+    "does not come from"
+   ],
+   "a": "“Everything in the world . . . does not originate with the Father.” It does not come from Jehovah.",
+   "src": "1 John 2:16"
+  },
+  {
+   "id": "what-spirit",
+   "q": "What is the spirit of the world?",
+   "keys": [
+    "spirit of the world",
+    "world spirit",
+    "worlds spirit",
+    "spirit of world",
+    "sprit of the world"
+   ],
+   "a": "It is the way people who are not God’s friends think and act. They are often selfish, and many reject Jehovah’s rules.",
+   "src": "Watchtower par. 4"
+  },
+  {
+   "id": "who-rules",
+   "q": "Who rules the world?",
+   "keys": [
+    "rules the world",
+    "ruler",
+    "rules this world",
+    "in charge of the world",
+    "boss of the world"
+   ],
+   "a": "The Bible says Satan rules this world now. But Jehovah is far more powerful than Satan!",
+   "src": "Watchtower par. 1, 17 / John 14:30"
+  },
+  {
+   "id": "satan-everywhere",
+   "q": "Is Satan everywhere?",
+   "keys": [
+    "satan everywhere",
+    "devil everywhere",
+    "every place",
+    "everywhere at once"
+   ],
+   "a": "No. The Bible does not say any angel can be everywhere at once. But the spirit of the world that Satan spreads is everywhere.",
+   "src": "Watchtower par. 1"
+  },
+  {
+   "id": "like-air",
+   "q": "Why is it like air?",
+   "keys": [
+    "air",
+    "polluted",
+    "pollution",
+    "breathe",
+    "breath",
+    "dirty air"
+   ],
+   "a": "Paul said it is like “the air.” Like dirty air, it is harmful but easy to breathe in, and it is everywhere.",
+   "src": "Watchtower par. 5 / Ephesians 2:1, 2"
+  },
+  {
+   "id": "said-no",
+   "q": "What do Jehovah’s people do about the spirit of the world?",
+   "keys": [
+    "reject",
+    "said no",
+    "say no",
+    "fight it",
+    "resist"
+   ],
+   "a": "When we learned the truth, we said no to the world’s ways. The Bible trains us “to reject ungodliness and worldly desires.”",
+   "src": "Watchtower par. 2 / Titus 2:11, 12"
+  },
+  {
+   "id": "draw-close",
+   "q": "How do I get close to Jehovah?",
+   "keys": [
+    "draw close",
+    "close to god",
+    "close to jehovah",
+    "closer"
+   ],
+   "a": "James says: “Draw close to God, and he will draw close to you.”",
+   "src": "Watchtower par. 2 / James 4:8"
+  },
+  {
+   "id": "sneaky",
+   "q": "Is the world sneaky?",
+   "keys": [
+    "sneaky",
+    "trick",
+    "subtle",
+    "pulled in"
+   ],
+   "a": "Yes. The world often tries to pull us in, in sneaky ways. So we keep guarding, even if we have fought hard before.",
+   "src": "Watchtower par. 3"
+  },
+  {
+   "id": "last-days-talk",
+   "q": "How would people talk in the last days?",
+   "keys": [
+    "last days",
+    "boastful",
+    "bragging",
+    "brag",
+    "haughty",
+    "proud"
+   ],
+   "a": "The Bible said people would be “boastful, haughty,” and “not open to any agreement.” You can hear that in how many people talk.",
+   "src": "Watchtower par. 6 / 2 Timothy 3:1-3"
+  },
+  {
+   "id": "bad-words",
+   "q": "Should I say bad words?",
+   "keys": [
+    "bad words",
+    "swear",
+    "mean words",
+    "bad word",
+    "rotten word",
+    "cuss"
+   ],
+   "a": "No. The Bible says: “Let a rotten word not come out of your mouth, but only what is good for building up.”",
+   "src": "Watchtower par. 8 / Ephesians 4:29"
+  },
+  {
+   "id": "texting",
+   "q": "Do my words matter when I text?",
+   "keys": [
+    "text",
+    "texting",
+    "typing",
+    "online words",
+    "electronically",
+    "in person"
+   ],
+   "a": "Yes! Christians use good words when they talk in person and when they type or text.",
+   "src": "Watchtower par. 7"
+  },
+  {
+   "id": "my-family",
+   "q": "How should I talk to my family?",
+   "keys": [
+    "my family",
+    "family",
+    "harshly",
+    "talk to mom",
+    "talk to dad",
+    "brother",
+    "sister"
+   ],
+   "a": "Kindly! Ask yourself: ‘Do I speak harshly to my family? What would they say about how I talk?’",
+   "src": "Watchtower par. 7"
+  },
+  {
+   "id": "words-heart",
+   "q": "Where do our words come from?",
+   "keys": [
+    "heart",
+    "come from",
+    "mouth",
+    "words come"
+   ],
+   "a": "Jesus said: “Whatever comes out of the mouth comes from the heart.” So to change our words, we change how we feel inside.",
+   "src": "Watchtower par. 8 / Matthew 15:18"
+  },
+  {
+   "id": "new-personality",
+   "q": "What is the new personality?",
+   "keys": [
+    "new personality",
+    "personality",
+    "put on",
+    "put away",
+    "colossians"
+   ],
+   "a": "It is like new clothes for the inside of us. We put away anger and mean talk, and we ask Jehovah in prayer to help us put on the new personality.",
+   "src": "Watchtower par. 8 / Colossians 3:8-10"
+  },
+  {
+   "id": "rules-old",
+   "q": "Are Jehovah’s rules old?",
+   "keys": [
+    "out of date",
+    "outdated",
+    "rules old",
+    "old rules",
+    "jehovahs rules",
+    "jehovahs ways"
+   ],
+   "a": "No! Jehovah’s ways are always for our good. They are higher than man’s ways, and they never get old.",
+   "src": "Watchtower par. 9 / Isaiah 48:17; 55:9"
+  },
+  {
+   "id": "hate-bad",
+   "q": "Should we hate what is bad?",
+   "keys": [
+    "hate",
+    "hate what is bad",
+    "what jehovah hates",
+    "psalm 97"
+   ],
+   "a": "Yes. “O you who love Jehovah, hate what is bad.” If we love Jehovah, we hate what he hates.",
+   "src": "Watchtower par. 10 / Psalm 97:10"
+  },
+  {
+   "id": "wrong-desire",
+   "q": "What if I want to do something wrong?",
+   "keys": [
+    "wrong desire",
+    "want something bad",
+    "do something wrong",
+    "wrong thing",
+    "tempted"
+   ],
+   "a": "Don’t give up! You can choose not to do it. Turn your eyes and your mind away from it right away. With Jehovah’s help, you can learn to hate what is bad.",
+   "src": "Watchtower par. 11"
+  },
+  {
+   "id": "joseph",
+   "q": "What did Joseph do?",
+   "keys": [
+    "joseph",
+    "josef",
+    "joesph",
+    "ran away",
+    "ran outside",
+    "genesis 39"
+   ],
+   "a": "When Joseph was asked to do something wrong, he said, “How could I . . . sin against God?” and he ran outside.",
+   "src": "Watchtower par. 11 / Genesis 39:9, 12"
+  },
+  {
+   "id": "internet",
+   "q": "Is the Internet bad?",
+   "keys": [
+    "internet",
+    "online",
+    "websites",
+    "computer",
+    "social media"
+   ],
+   "a": "We use the Internet for many good things, even worship. But much of it shows the spirit of the world, so we must be careful.",
+   "src": "Watchtower par. 12"
+  },
+  {
+   "id": "believe-online",
+   "q": "Is everything online true?",
+   "keys": [
+    "true online",
+    "believe everything",
+    "facts",
+    "check the facts",
+    "fake",
+    "not true"
+   ],
+   "a": "No. Some things online are not true and fool people. “The naive person believes every word, But the shrewd one ponders each step.”",
+   "src": "Watchtower par. 12, 13 / Proverbs 14:15"
+  },
+  {
+   "id": "screen-time",
+   "q": "How much time should I spend on screens?",
+   "keys": [
+    "screen time",
+    "screen",
+    "scrolling",
+    "too much time",
+    "time online",
+    "tablet",
+    "phone"
+   ],
+   "a": "Not too much! Limit your time online and make “the best use of your time.” Mom and Dad help kids stay safe online.",
+   "src": "Watchtower par. 13, 14 / Ephesians 5:15, 16"
+  },
+  {
+   "id": "gloria",
+   "q": "Who was Gloria?",
+   "keys": [
+    "gloria",
+    "rich",
+    "famous",
+    "fame"
+   ],
+   "a": "Gloria wanted to be rich and famous and stopped going to meetings. Then she studied the Bible and prayed more. Now she says she is rich with spiritual blessings!",
+   "src": "Watchtower par. 15"
+  },
+  {
+   "id": "robert",
+   "q": "Who was Robert?",
+   "keys": [
+    "robert",
+    "slave",
+    "freedom",
+    "free"
+   ],
+   "a": "Robert thought he was free, but he was really a slave to the world. He chose friends who love Jehovah and changed how he dresses and talks. Now he feels truly rich.",
+   "src": "Watchtower par. 16 / 2 Peter 2:19"
+  },
+  {
+   "id": "stronger",
+   "q": "Is Jehovah stronger than Satan?",
+   "keys": [
+    "stronger",
+    "powerful",
+    "greater",
+    "more power",
+    "beat satan",
+    "1 john 4:4"
+   ],
+   "a": "Yes! Jehovah is far more powerful than Satan. “The one who is in union with you is greater than the one who is in union with the world.”",
+   "src": "Watchtower par. 17 / 1 John 4:4"
+  },
+  {
+   "id": "holy-spirit",
+   "q": "How does Jehovah help us?",
+   "keys": [
+    "holy spirit",
+    "help us",
+    "jehovah help",
+    "luke 11"
+   ],
+   "a": "Jehovah gives his holy spirit to those who ask him. It is the most powerful force in the universe!",
+   "src": "Watchtower par. 17 / Luke 11:13"
+  },
+  {
+   "id": "picture",
+   "q": "What is in the picture?",
+   "keys": [
+    "picture",
+    "couple",
+    "tv",
+    "video",
+    "good news according to jesus"
+   ],
+   "a": "A husband and wife happily follow along in their Bibles while a Bible video, “The Good News According to Jesus,” plays on TV.",
+   "src": "Watchtower picture, par. 15"
+  },
+  {
+   "id": "songs",
+   "q": "What songs do we sing?",
+   "keys": [
+    "song",
+    "songs",
+    "sing",
+    "singing",
+    "22",
+    "124",
+    "ever loyal",
+    "kingdom is in place"
+   ],
+   "a": "We start with Song 22, “The Kingdom Is in Place—Let It Come!” and end with Song 124, “Ever Loyal.”",
+   "src": "Watchtower, pp. 26, 31"
+  }
+ ]
+}
