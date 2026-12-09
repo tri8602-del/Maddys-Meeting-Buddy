@@ -2450,11 +2450,24 @@ if($("peekHead")) $("peekHead").addEventListener("click",()=>$("meetingScreen").
   const screen=$("meetingScreen");
   const body=screen && screen.querySelector(".meet-body");
   if(!body || !screen) return;
-  body.addEventListener("scroll",()=>{
-    if(window.matchMedia("(max-width:900px), (max-height:820px)").matches){
-      screen.classList.toggle("head-away", body.scrollTop>24);
-    }
-  });
+  /* Hiding the top bar gives its height to .meet-body. If the part is only a little taller
+     than the screen, that extra room swallows the whole scroll range, the browser snaps
+     scrollTop back to 0, the bar comes back, and the bottom of the part is stuck under the
+     Previous/Next bar. So only hide the bar when the part will STILL scroll after the bar
+     is gone (by more than the 24px trigger plus a small safety margin). */
+  const top=screen.querySelector(".meet-top");
+  let headH=0;
+  function sync(){
+    if(!window.matchMedia("(max-width:900px), (max-height:820px)").matches) return;
+    const away=screen.classList.contains("head-away");
+    if(!away && top) headH=top.offsetHeight||headH;
+    const spare=body.scrollHeight-body.clientHeight;   /* scroll range in the current layout */
+    let want=body.scrollTop>24;
+    if(want && !away && spare<=headH+24+12) want=false;  /* would not scroll once the bar is gone */
+    if(want!==away) screen.classList.toggle("head-away", want);
+  }
+  body.addEventListener("scroll",sync);
+  window.addEventListener("resize",sync);
 })();
 
 function applyWeekChrome(){
