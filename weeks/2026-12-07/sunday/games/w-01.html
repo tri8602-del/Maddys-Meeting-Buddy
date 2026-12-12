@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>¶1 · John’s thank-you notebook</title>
+</head>
+<body>
+<div id="app"></div>
+<script>
+/* Data for the shared engine (engine.js). Based only on the paragraph and the scriptures it cites. */
+window.GAME={
+ "title": "¶1 · John’s thank-you notebook",
+ "sub": "John said “Thank you” to everyone who helped him.",
+ "img": "../art/g-01.jpg",
+ "done": "A thankful heart is a happy heart!",
+ "doneEmoji": "📒",
+ "rounds": [
+  {
+   "type": "find",
+   "img": "../wt-pages/p7.jpg",
+   "q": "Look at the picture. Find these:",
+   "spots": [
+    {
+     "t": "The photo album",
+     "x": 40,
+     "y": 57,
+     "w": 19,
+     "h": 12,
+     "why": "Found it! The visitor looks at John’s photos with him."
+    },
+    {
+     "t": "The tray of food",
+     "x": 0,
+     "y": 68,
+     "w": 27,
+     "h": 22,
+     "why": "Found it! A kind visit with a snack."
+    },
+    {
+     "t": "The caregiver",
+     "x": 61,
+     "y": 22,
+     "w": 15,
+     "h": 50,
+     "why": "Found him! He helps John every day."
+    },
+    {
+     "t": "John praying by his bed",
+     "x": 77,
+     "y": 50,
+     "w": 15,
+     "h": 25,
+     "why": "Found him! John thanks Jehovah for each person."
+    },
+    {
+     "t": "The little notebook",
+     "x": 80,
+     "y": 77,
+     "w": 12,
+     "h": 8,
+     "why": "Found it! John wrote each helper’s name in it."
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "q": "What did John say each time someone helped him?",
+   "opts": [
+    {
+     "t": "“Thank you!”",
+     "e": "🙏",
+     "ok": 1,
+     "why": "Yes! Even for a small kindness."
+    },
+    {
+     "t": "“Go away!”",
+     "e": "🙅",
+     "why": null
+    }
+   ]
+  },
+  {
+   "type": "tf",
+   "items": [
+    {
+     "t": "John wrote the name of each helper in a little notebook.",
+     "ok": 1,
+     "why": "True!"
+    },
+    {
+     "t": "At night he thanked Jehovah for each person who was kind to him.",
+     "ok": 1,
+     "why": "True. He knelt by his bed to pray."
+    },
+    {
+     "t": "Being thankful made John grumpy.",
+     "ok": 0,
+     "why": "False! John was a very happy and contented person."
+    }
+   ]
+  }
+ ],
+ "id": "w-01"
+};
+</script>
+<script src="../../../../sunday/engine.js"></script>
+</body>
+</html>

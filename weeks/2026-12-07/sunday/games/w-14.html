@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>¶16 · Show thanks with actions</title>
+</head>
+<body>
+<div id="app"></div>
+<script>
+/* Data for the shared engine (engine.js). Based only on the paragraph and the scriptures it cites. */
+window.GAME={
+ "title": "¶16 · Show thanks with actions",
+ "sub": "Do something kind to say thank you.",
+ "img": "../art/g-14.jpg",
+ "done": "Giving makes us happy!",
+ "doneEmoji": "🎀",
+ "rounds": [
+  {
+   "type": "fill",
+   "before": "“There is more happiness in",
+   "ans": "giving",
+   "after": "than there is in receiving.”",
+   "opts": [
+    "giving",
+    "sleeping",
+    "hiding",
+    "yelling"
+   ],
+   "why": "Yes! Jesus said that.",
+   "ref": "Acts 20:35"
+  },
+  {
+   "type": "tf",
+   "items": [
+    {
+     "t": "When someone is kind to you, look for ways to show you are thankful.",
+     "ok": 1,
+     "why": "True!"
+    },
+    {
+     "t": "Showing thanks with actions helps others feel loved and valued.",
+     "ok": 1,
+     "why": "True."
+    },
+    {
+     "t": "It makes our friendship weaker.",
+     "ok": 0,
+     "why": "False. It makes our friendship stronger!"
+    }
+   ]
+  }
+ ],
+ "id": "w-14"
+};
+</script>
+<script src="../../../../sunday/engine.js"></script>
+</body>
+</html>

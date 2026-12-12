@@ -10,7 +10,8 @@ self.MMB_WEEK = {
   midweek: "weeks/2026-12-07/midweek",
   sundays: [
     {date: "2026-11-22", path: "weeks/2026-11-16/sunday"},
-    {date: "2026-12-06", path: "weeks/2026-11-30/sunday"}
+    {date: "2026-12-06", path: "weeks/2026-11-30/sunday"},
+    {date: "2026-12-13", path: "weeks/2026-12-07/sunday"}
   ]
 };
 (function(w){

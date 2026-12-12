@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>¶5 · A cheerful heart</title>
+</head>
+<body>
+<div id="app"></div>
+<script>
+/* Data for the shared engine (engine.js). Based only on the paragraph and the scriptures it cites. */
+window.GAME={
+ "title": "¶5 · A cheerful heart",
+ "sub": "Being thankful makes us happier.",
+ "img": "../art/g-05.jpg",
+ "done": "A cheerful heart is like a party every day!",
+ "doneEmoji": "🎂",
+ "rounds": [
+  {
+   "type": "fill",
+   "before": "“The one with a cheerful heart has a continual",
+   "ans": "feast",
+   "after": "”",
+   "opts": [
+    "feast",
+    "sneeze",
+    "puddle",
+    "nap"
+   ],
+   "why": "Yes! Like a big happy meal that never ends.",
+   "ref": "Proverbs 15:15"
+  },
+  {
+   "type": "sort",
+   "bins": [
+    "Looking at the good",
+    "Looking only at the bad"
+   ],
+   "cards": [
+    {
+     "t": "“Thank you for my dinner!”",
+     "b": 0,
+     "why": "Yes! A thankful thought."
+    },
+    {
+     "t": "“I’m so happy I have my family!”",
+     "b": 0,
+     "why": "Yes! A thankful thought."
+    },
+    {
+     "t": "“Nothing is ever good.”",
+     "b": 1,
+     "why": "Right. That only looks at the bad."
+    },
+    {
+     "t": "“I never get anything!”",
+     "b": 1,
+     "why": "Right. That forgets the good things."
+    }
+   ],
+   "q": "Sort the thoughts."
+  },
+  {
+   "type": "quiz",
+   "q": "What does being thankful do to our happiness?",
+   "opts": [
+    {
+     "t": "It makes us happier",
+     "e": "😄",
+     "ok": 1,
+     "why": "Yes! Gratitude increases our happiness."
+    },
+    {
+     "t": "It makes us grumpier",
+     "e": "😠",
+     "why": null
+    }
+   ]
+  }
+ ],
+ "id": "w-05"
+};
+</script>
+<script src="../../../../sunday/engine.js"></script>
+</body>
+</html>
