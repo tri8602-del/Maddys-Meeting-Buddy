@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>¶4 · Don’t look only at the bad</title>
+</head>
+<body>
+<div id="app"></div>
+<script>
+/* Data for the shared engine (engine.js). Based only on the paragraph and the scriptures it cites. */
+window.GAME={
+ "title": "¶4 · Don’t look only at the bad",
+ "sub": "Looking only at bad things steals our joy.",
+ "img": "../art/g-04.jpg",
+ "done": "Look for the good things too!",
+ "doneEmoji": "🌦️",
+ "rounds": [
+  {
+   "type": "fill",
+   "before": "“All the days of the afflicted one are",
+   "ans": "bad",
+   "after": ". . .”",
+   "opts": [
+    "bad",
+    "pink",
+    "loud",
+    "short"
+   ],
+   "why": "Yes. If we look only at the bad, every day seems gloomy.",
+   "ref": "Proverbs 15:15"
+  },
+  {
+   "type": "quiz",
+   "q": "If we look only at the bad things, every day seems…",
+   "opts": [
+    {
+     "t": "Gloomy",
+     "e": "🌧️",
+     "ok": 1,
+     "why": "Yes. And we stop seeing the good things."
+    },
+    {
+     "t": "Like a party",
+     "e": "🎉",
+     "why": null
+    }
+   ]
+  },
+  {
+   "type": "tf",
+   "items": [
+    {
+     "t": "We can’t always choose our hard times, but we can choose how we act.",
+     "ok": 1,
+     "why": "True!"
+    },
+    {
+     "t": "Thinking only about bad things robs us of joy.",
+     "ok": 1,
+     "why": "True. It blinds us to the good things."
+    }
+   ]
+  }
+ ],
+ "id": "w-04"
+};
+</script>
+<script src="../../../../sunday/engine.js"></script>
+</body>
+</html>

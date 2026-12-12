@@ -1,0 +1,426 @@
+{
+ "week": "2026-12-13",
+ "mode": "sunday",
+ "title": "Show Yourself Thankful—Why and How?",
+ "source": "The Watchtower (Study), October 2026, pp. 6–11, study article for December 7–13, 2026",
+ "sourceUrl": "https://wol.jw.org/en/wol/d/r1/lp-e/2026601",
+ "noMatch": "Great question! Let’s ask Mom or Dad after the meeting!",
+ "suggested": [
+  "about",
+  "john",
+  "say-thanks",
+  "count-blessings",
+  "prayer",
+  "songs"
+ ],
+ "qa": [
+  {
+   "id": "about",
+   "q": "What is this week about?",
+   "keys": [
+    "this week",
+    "about this week",
+    "article",
+    "lesson",
+    "theme",
+    "whats it about"
+   ],
+   "a": "This week is about being thankful! We learn why to be thankful, how to grow a thankful heart, and how to show it in words and actions.",
+   "src": "Watchtower par. 3"
+  },
+  {
+   "id": "theme-scripture",
+   "q": "What is the theme scripture?",
+   "keys": [
+    "theme scripture",
+    "theme verse",
+    "colossians 3:15",
+    "colossians",
+    "show yourselves thankful",
+    "show yourself thankful"
+   ],
+   "a": "“Show yourselves thankful.” It means we don’t just feel thankful, we show it too!",
+   "src": "Colossians 3:15 / Watchtower par. 3"
+  },
+  {
+   "id": "john",
+   "q": "Who was John?",
+   "keys": [
+    "john",
+    "jon",
+    "notebook",
+    "95",
+    "caregiver",
+    "old man"
+   ],
+   "a": "John was 95 and very sick. Each time someone helped him, he said “Thank you” and wrote their name in a little notebook. At night he thanked Jehovah for each one.",
+   "src": "Watchtower par. 1"
+  },
+  {
+   "id": "john-happy",
+   "q": "Was John happy?",
+   "keys": [
+    "john happy",
+    "john sad",
+    "contented",
+    "happy and contented"
+   ],
+   "a": "Yes! Even though he was very sick, John stayed a very happy and contented person. Being thankful helps us be happy.",
+   "src": "Watchtower par. 1"
+  },
+  {
+   "id": "why-thankful",
+   "q": "Why should I be thankful?",
+   "keys": [
+    "why be thankful",
+    "why thankful",
+    "why should i be thankful",
+    "reasons to be thankful",
+    "why say thank you"
+   ],
+   "a": "Being thankful makes us happier, helps us worry less, and most of all, draws us closer to Jehovah!",
+   "src": "Watchtower par. 19"
+  },
+  {
+   "id": "thankless-world",
+   "q": "Are people in the world thankful?",
+   "keys": [
+    "thankless",
+    "unthankful",
+    "ungrateful",
+    "not thankful",
+    "last days",
+    "entitled"
+   ],
+   "a": "Many are not. The Bible said that in the last days, people would be “unthankful.” Some forget to say thank you, and some act like everything is owed to them.",
+   "src": "Watchtower par. 2 / 2 Timothy 3:1, 2"
+  },
+  {
+   "id": "feel-or-show",
+   "q": "Is it enough to just feel thankful?",
+   "keys": [
+    "just feel",
+    "enough",
+    "feel thankful",
+    "feel grateful",
+    "inside"
+   ],
+   "a": "No. We feel thankful, and we also look for ways to show it!",
+   "src": "Watchtower par. 3 / Colossians 3:15"
+  },
+  {
+   "id": "only-bad",
+   "q": "What if I only think about bad things?",
+   "keys": [
+    "bad things",
+    "gloomy",
+    "negative",
+    "only the bad",
+    "sad day",
+    "afflicted"
+   ],
+   "a": "Then every day seems gloomy, and we stop seeing the good things. We can’t always stop hard times, but we can choose how we act.",
+   "src": "Watchtower par. 4 / Proverbs 15:15"
+  },
+  {
+   "id": "feast",
+   "q": "What is a continual feast?",
+   "keys": [
+    "feast",
+    "continual",
+    "cheerful heart",
+    "cheerful",
+    "fest"
+   ],
+   "a": "Proverbs says “the one with a cheerful heart has a continual feast.” A thankful heart that looks at good things feels happy, like a party meal that never ends!",
+   "src": "Watchtower par. 5 / Proverbs 15:15"
+  },
+  {
+   "id": "worry",
+   "q": "How does being thankful help when I worry?",
+   "keys": [
+    "worry",
+    "worried",
+    "anxious",
+    "axious",
+    "peace of god",
+    "philippians 4"
+   ],
+   "a": "When we thank Jehovah, we think about all he has already given us. Then we trust he will keep caring for us. He gives us “the peace of God.”",
+   "src": "Watchtower par. 6 / Philippians 4:6, 7"
+  },
+  {
+   "id": "birds",
+   "q": "What about the birds?",
+   "keys": [
+    "birds",
+    "bird",
+    "birds of heaven",
+    "feeds them",
+    "matthew 6"
+   ],
+   "a": "Jesus said: “Observe intently the birds of heaven . . . your heavenly Father feeds them.” Jehovah cares for us too!",
+   "src": "Watchtower par. 6 / Matthew 6:26"
+  },
+  {
+   "id": "good-gift",
+   "q": "Where do good things come from?",
+   "keys": [
+    "good gift",
+    "gifts",
+    "good things",
+    "presents",
+    "james 1:17",
+    "from above"
+   ],
+   "a": "From Jehovah! “Every good gift and every perfect present is from above.”",
+   "src": "Watchtower par. 7 / James 1:17"
+  },
+  {
+   "id": "closer",
+   "q": "How does being thankful bring me close to Jehovah?",
+   "keys": [
+    "closer to jehovah",
+    "close to jehovah",
+    "draws us closer",
+    "best friend",
+    "father and friend"
+   ],
+   "a": "When we are thankful for Jehovah’s kindness, we get closer to him as our loving Father and best Friend.",
+   "src": "Watchtower par. 7"
+  },
+  {
+   "id": "ransom",
+   "q": "Why did Jehovah give us the ransom?",
+   "keys": [
+    "ransom",
+    "undeserved kindness",
+    "deserve",
+    "earned it",
+    "salvation"
+   ],
+   "a": "Not because we earned it, but because he loves us. The ransom is one of Jehovah’s gifts to us.",
+   "src": "Watchtower par. 7 / Romans 3:24; Ephesians 2:8"
+  },
+  {
+   "id": "past-help",
+   "q": "Why should I remember how Jehovah helped me?",
+   "keys": [
+    "remember how jehovah helped",
+    "past blessings",
+    "helped me before",
+    "extra strength",
+    "never forget",
+    "psalm 103"
+   ],
+   "a": "When we remember how Jehovah gave us extra strength in hard times, we feel very thankful. “May I never forget all that he has done.”",
+   "src": "Watchtower par. 8 / Psalm 103:2"
+  },
+  {
+   "id": "clay-jar",
+   "q": "What is the treasure in earthen vessels?",
+   "keys": [
+    "earthen",
+    "vessels",
+    "clay",
+    "jar",
+    "treasure",
+    "power beyond"
+   ],
+   "a": "Paul said we are like clay jars, “so that the power beyond what is normal may be God’s and not from us.” Jehovah gives us extra strength.",
+   "src": "Watchtower par. 8 / 2 Corinthians 4:7"
+  },
+  {
+   "id": "count-blessings",
+   "q": "How do I count my blessings?",
+   "keys": [
+    "count my blessings",
+    "blessings",
+    "blessing",
+    "bleesings",
+    "blessing list",
+    "make a list"
+   ],
+   "a": "Take time each day, in the morning, at night, or any time, to think of things you are thankful for. Like John, you can write a list!",
+   "src": "Watchtower par. 9 / 1 Thessalonians 5:18"
+  },
+  {
+   "id": "blessing-ideas",
+   "q": "What can I put on my blessings list?",
+   "keys": [
+    "put on my list",
+    "what blessings",
+    "sunset",
+    "warm hug",
+    "yummy meal",
+    "prayers he hears"
+   ],
+   "a": "Jehovah hears your prayers, a scripture can comfort you, and a video can be just what you needed. Also a pretty sunset, a yummy meal, and a warm hug!",
+   "src": "Watchtower par. 10 / Acts 17:25"
+  },
+  {
+   "id": "hug-story",
+   "q": "What happened to the sister who was crying?",
+   "keys": [
+    "sister who was crying",
+    "crying sister",
+    "hugged",
+    "sang with her",
+    "sad sister",
+    "arm around"
+   ],
+   "a": "A sister was sad and crying at the meeting. Another sister came over, put her arm around her, and sang the song with her. That hug made her feel loved.",
+   "src": "Watchtower par. 11"
+  },
+  {
+   "id": "brothers-sisters",
+   "q": "Are my brothers and sisters a blessing?",
+   "keys": [
+    "brothers and sisters",
+    "brothers",
+    "congregation",
+    "unity",
+    "small kind acts"
+   ],
+   "a": "Yes! Even small kind acts from them are blessings. “How good and how pleasant it is For brothers to dwell together in unity!”",
+   "src": "Watchtower par. 11 / Psalm 133:1"
+  },
+  {
+   "id": "word-deed",
+   "q": "How can I show I am thankful?",
+   "keys": [
+    "show thankful",
+    "show i am thankful",
+    "word and deed",
+    "in word",
+    "in deed",
+    "words and actions"
+   ],
+   "a": "In words and in actions! “Whatever it is that you do in word or in deed,” do it thanking God.",
+   "src": "Watchtower par. 13 / Colossians 3:17"
+  },
+  {
+   "id": "say-thanks",
+   "q": "When should I say thank you?",
+   "keys": [
+    "say thank you",
+    "thank you",
+    "holding a door",
+    "hold the door",
+    "small kindness"
+   ],
+   "a": "Make it a habit! Say thank you even for small kind things, like when someone holds a door or says something kind.",
+   "src": "Watchtower par. 14"
+  },
+  {
+   "id": "thank-note",
+   "q": "Can I write a thank-you note?",
+   "keys": [
+    "thank you note",
+    "thank-you note",
+    "letter",
+    "thank you card",
+    "send a text",
+    "email",
+    "elder"
+   ],
+   "a": "Yes! You can send a text, an email, or a letter. You could thank an elder who helped your family, and his wife too.",
+   "src": "Watchtower par. 14 / 1 Thessalonians 5:12, 13"
+  },
+  {
+   "id": "prayer",
+   "q": "How do I thank Jehovah?",
+   "keys": [
+    "thank jehovah",
+    "prayer",
+    "pray",
+    "prayers",
+    "thanksgiving",
+    "psalm 95"
+   ],
+   "a": "Most of all, in prayer! We ask Jehovah for help, but we also remember to thank him for our blessings. “Let us come into his presence with thanksgiving.”",
+   "src": "Watchtower par. 15 / Psalm 95:2"
+  },
+  {
+   "id": "giving",
+   "q": "Why does giving make me happy?",
+   "keys": [
+    "giving",
+    "happiness in giving",
+    "acts 20:35",
+    "receiving",
+    "more happiness"
+   ],
+   "a": "Jesus said: “There is more happiness in giving than there is in receiving.” Showing thanks with actions makes us happy and makes friendships stronger.",
+   "src": "Watchtower par. 16 / Acts 20:35"
+  },
+  {
+   "id": "give-to-jehovah",
+   "q": "What can I give to Jehovah?",
+   "keys": [
+    "give to jehovah",
+    "living sacrifice",
+    "sacrifice",
+    "romans 12",
+    "whole soul",
+    "whole-souled"
+   ],
+   "a": "We give Jehovah our whole self. We read his Word, share the good news, go to the meetings, and give to support his work.",
+   "src": "Watchtower par. 17, 18 / Romans 12:1"
+  },
+  {
+   "id": "tree",
+   "q": "What about the tree by the water?",
+   "keys": [
+    "tree",
+    "streams of water",
+    "psalm 1",
+    "reads his law"
+   ],
+   "a": "Psalm 1 says the one who reads Jehovah’s law day and night is like a tree planted by streams of water. It grows fruit and does well!",
+   "src": "Watchtower par. 18 / Psalm 1:2, 3"
+  },
+  {
+   "id": "reward",
+   "q": "Will Jehovah reward me?",
+   "keys": [
+    "reward",
+    "rewarder",
+    "blessings too many",
+    "hebrews 11:6",
+    "too numerous"
+   ],
+   "a": "Yes! Jehovah is the “rewarder of those earnestly seeking him.” He will give blessings too many to count, now and forever.",
+   "src": "Watchtower par. 19 / Hebrews 11:6"
+  },
+  {
+   "id": "pictures",
+   "q": "What is in the pictures?",
+   "keys": [
+    "picture",
+    "pictures",
+    "photo",
+    "photos",
+    "image"
+   ],
+   "a": "An old brother named John thanks Jehovah in prayer. A sister on a rainy day counts her blessings. Then she thanks the brothers who visited her and gives a gift with a card.",
+   "src": "Watchtower pictures, par. 1, 9-10, 14"
+  },
+  {
+   "id": "songs",
+   "q": "What songs do we sing?",
+   "keys": [
+    "song",
+    "songs",
+    "sing",
+    "singing",
+    "46",
+    "139",
+    "we thank you jehovah",
+    "see yourself when all is new"
+   ],
+   "a": "We start with Song 46, “We Thank You, Jehovah,” and end with Song 139, “See Yourself When All Is New.”",
+   "src": "Watchtower, pp. 6, 11"
+  }
+ ]
+}

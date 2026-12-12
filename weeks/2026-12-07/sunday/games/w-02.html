@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>¶2 · A thankless world</title>
+</head>
+<body>
+<div id="app"></div>
+<script>
+/* Data for the shared engine (engine.js). Based only on the paragraph and the scriptures it cites. */
+window.GAME={
+ "title": "¶2 · A thankless world",
+ "sub": "The Bible said people would be unthankful.",
+ "img": "../art/g-02.jpg",
+ "done": "We can be different!",
+ "doneEmoji": "🌍",
+ "rounds": [
+  {
+   "type": "quiz",
+   "q": "The Bible said that in the last days, people would be…",
+   "opts": [
+    {
+     "t": "Unthankful",
+     "e": "😤",
+     "ok": 1,
+     "why": "Yes. Many people today are unthankful."
+    },
+    {
+     "t": "Always saying thank you",
+     "e": "😊",
+     "why": null
+    }
+   ],
+   "ref": "2 Timothy 3:1, 2"
+  },
+  {
+   "type": "fill",
+   "before": "“In the last days . . . men will be . . . disobedient to parents,",
+   "ans": "unthankful",
+   "after": ", disloyal.”",
+   "opts": [
+    "unthankful",
+    "purple",
+    "sleepy",
+    "giant"
+   ],
+   "why": "Yes. That is what the Bible foretold.",
+   "ref": "2 Timothy 3:1, 2"
+  },
+  {
+   "type": "tf",
+   "items": [
+    {
+     "t": "Some people just forget to say thank you.",
+     "ok": 1,
+     "why": "True."
+    },
+    {
+     "t": "Some people act like everything is owed to them.",
+     "ok": 1,
+     "why": "True. That is a selfish attitude."
+    },
+    {
+     "t": "Jehovah wants us to act just like the thankless world.",
+     "ok": 0,
+     "why": "False. His worshippers must be different."
+    }
+   ]
+  }
+ ],
+ "id": "w-02"
+};
+</script>
+<script src="../../../../sunday/engine.js"></script>
+</body>
+</html>

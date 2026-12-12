@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>¶14 · Say thank you</title>
+</head>
+<body>
+<div id="app"></div>
+<script>
+/* Data for the shared engine (engine.js). Based only on the paragraph and the scriptures it cites. */
+window.GAME={
+ "title": "¶14 · Say thank you",
+ "sub": "Say thank you, even for small kindnesses.",
+ "img": "../art/g-12.jpg",
+ "done": "Thank you, thank you, thank you!",
+ "doneEmoji": "💌",
+ "rounds": [
+  {
+   "type": "find",
+   "img": "../wt-pages/p10.jpg",
+   "q": "Look at the picture. Find these:",
+   "spots": [
+    {
+     "t": "The sister talking with her visitors",
+     "x": 1,
+     "y": 20,
+     "w": 18,
+     "h": 64,
+     "why": "Found her! She is happy they came."
+    },
+    {
+     "t": "The brothers who came to encourage her",
+     "x": 20,
+     "y": 15,
+     "w": 33,
+     "h": 70,
+     "why": "Found them!"
+    },
+    {
+     "t": "The cookies and card she gives",
+     "x": 68,
+     "y": 47,
+     "w": 10,
+     "h": 14,
+     "why": "Found them! A thank-you gift."
+    },
+    {
+     "t": "The happy wife",
+     "x": 78,
+     "y": 33,
+     "w": 11,
+     "h": 60,
+     "why": "Found her! She is glad to be thanked."
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "q": "When should we say thank you?",
+   "opts": [
+    {
+     "t": "Even for a small kindness, like holding a door",
+     "e": "🚪",
+     "ok": 1,
+     "why": "Yes! Make it a habit."
+    },
+    {
+     "t": "Only for big presents",
+     "e": "🎁",
+     "why": null
+    }
+   ]
+  },
+  {
+   "type": "tf",
+   "items": [
+    {
+     "t": "You can say thank you with a text, an email, or a letter.",
+     "ok": 1,
+     "why": "True!"
+    },
+    {
+     "t": "We can thank an elder who helped our family.",
+     "ok": 1,
+     "why": "True. And his wife too!"
+    }
+   ]
+  }
+ ],
+ "id": "w-12"
+};
+</script>
+<script src="../../../../sunday/engine.js"></script>
+</body>
+</html>

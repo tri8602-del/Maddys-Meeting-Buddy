@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>¶13 · In word and in deed</title>
+</head>
+<body>
+<div id="app"></div>
+<script>
+/* Data for the shared engine (engine.js). Based only on the paragraph and the scriptures it cites. */
+window.GAME={
+ "title": "¶13 · In word and in deed",
+ "sub": "Show thanks with words and with actions.",
+ "img": "../art/g-11.jpg",
+ "done": "Words and actions both say thank you!",
+ "doneEmoji": "🗣️",
+ "rounds": [
+  {
+   "type": "fill",
+   "before": "“Whatever it is that you do in word or in",
+   "ans": "deed",
+   "after": ", do everything in the name of the Lord Jesus.”",
+   "opts": [
+    "deed",
+    "bed",
+    "speed",
+    "seed"
+   ],
+   "why": "Yes! A deed is something we do.",
+   "ref": "Colossians 3:17"
+  },
+  {
+   "type": "sort",
+   "bins": [
+    "In words",
+    "In actions"
+   ],
+   "cards": [
+    {
+     "t": "Saying “Thank you!”",
+     "b": 0,
+     "why": "Yes! That uses words."
+    },
+    {
+     "t": "Writing a thank-you note",
+     "b": 0,
+     "why": "Yes! Words in writing."
+    },
+    {
+     "t": "Thanking Jehovah in prayer",
+     "b": 0,
+     "why": "Yes!"
+    },
+    {
+     "t": "Doing something kind back",
+     "b": 1,
+     "why": "Yes! That is a deed."
+    },
+    {
+     "t": "Helping someone who helped me",
+     "b": 1,
+     "why": "Yes! An action."
+    }
+   ],
+   "q": "Sort the ways to show thanks."
+  },
+  {
+   "type": "tf",
+   "items": [
+    {
+     "t": "Jehovah is pleased when we thank other people too.",
+     "ok": 1,
+     "why": "True!"
+    }
+   ]
+  }
+ ],
+ "id": "w-11"
+};
+</script>
+<script src="../../../../sunday/engine.js"></script>
+</body>
+</html>
