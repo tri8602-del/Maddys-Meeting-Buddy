@@ -599,7 +599,7 @@ self.ASK_BRUTUS_BUILTIN = [
 "starving",
 "lunch"
 ],
-"a": "Quietly tell Mom you're hungry. Whisper it, or tap her arm. Maybe she has a snack!"
+"a": "We don't have snacks at the meeting. Your tummy can wait a little! You can have a yummy snack after the meeting."
 },
 {
 "id": "thirsty",
