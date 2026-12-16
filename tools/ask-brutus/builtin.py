@@ -85,7 +85,7 @@ MEETING = [
 ("bored", "I'm bored.", ["bored","boring","borde","bord","nothing to do"],
  "Try this: listen for one new word, play the game for this part, or draw what you hear. I'm right here with you."),
 ("hungry", "I'm hungry.", ["hungry","hungy","hugry","snack","food","eat","starving","lunch"],
- "Quietly tell Mom you're hungry. Whisper it, or tap her arm. Maybe she has a snack!"),
+ "We don't have snacks at the meeting. Your tummy can wait a little! You can have a yummy snack after the meeting."),
 ("thirsty", "I'm thirsty.", ["thirsty","thristy","drink","water bottle","juice"],
  "Quietly tell Mom you're thirsty. Whisper or tap her arm, and she can help you get a drink."),
 ("bathroom", "I need the bathroom.", ["bathroom","potty","toilet","pee","restroom","bathrom","bathroon","go to the bathroom"],
